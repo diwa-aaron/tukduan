@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/tukduan/static/css/main.eed047d1.css",
+    "main.js": "/tukduan/static/js/main.cb1d5a07.js",
+    "static/js/453.daa50a2f.chunk.js": "/tukduan/static/js/453.daa50a2f.chunk.js",
+    "static/media/header.png": "/tukduan/static/media/header.11c56906f1f7d12aff23.png",
+    "static/media/logo.png": "/tukduan/static/media/logo.997cf10c32214fd66c1e.png",
+    "index.html": "/tukduan/index.html",
+    "main.eed047d1.css.map": "/tukduan/static/css/main.eed047d1.css.map",
+    "main.cb1d5a07.js.map": "/tukduan/static/js/main.cb1d5a07.js.map",
+    "453.daa50a2f.chunk.js.map": "/tukduan/static/js/453.daa50a2f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eed047d1.css",
+    "static/js/main.cb1d5a07.js"
+  ]
+}
